@@ -21,3 +21,10 @@ FRANCISCO CARLOS LÓPEZ JURADO
 * [Improvement 4: Producto entre un número y la inversa de una fracción.](Improvements#improvement-4-producto-entre-un-n%C3%BAmero-y-la-inversa-de-una-fracci%C3%B3n)
 * [Improvement 5: Formatear el nombre de un usuario.](Improvements#improvement-5-formatear-el-nombre-de-un-usuario)
 * [Improvement 6: Multiplicar cada elemento una colección de número decimales, por un número.](Improvements#improvement-6-multiplicar-cada-elemento-una-colecci%C3%B3n-de-n%C3%BAmero-decimales-por-un-n%C3%BAmero)
+
+## Estándares de Trabajo
+* [Para cada mejora, existe una rama en el repositorio. Cada una de estas ramas reciben el nombre de _**Improvement#X**_]
+* [Tras cada mejora, el comentario a utilizar en el commit debe de estar precedido por una # y el número del improvement.]
+* [Antes de hacer el merge de cada rama utilizada para mejoras, con la rama development, es necesario ejecutar las pruebas de cada clase afectada tras el desarrollo.]
+* [Solo el arquitecto tiene la potestad de hacer merge, commit y push sobre la rama master.]
+* [Los desarrollos sobre la rama development, también quedan prohibidos.]
