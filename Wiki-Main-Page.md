@@ -7,7 +7,7 @@ FRANCISCO CARLOS LÓPEZ JURADO
 
 ### Programadores
 * [JAVIER MOLINA MALDONADO](https://github.com/jmolinma/PracticaSoftwareColaborativo2016.git)
-* [TAMARA JIMÉNEZ](@TamaraJDz)
+* [TAMARA JIMÉNEZ](https://github.com/TamaraJDz)
 * [EMILIO CASTELLANO](https://github.com/ecastel6/IWVG.SwC.EmilioCastellano)
 
 ## Improvements
