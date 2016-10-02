@@ -83,16 +83,18 @@ Algunos casos de ejemplo:
 `User: User("Carmen", "Pérez")`
 `Resultado: "C_a_r_m_e_n"`
 
-## Improvement 6: Formatear el nombre de un usuario.
+## Improvement 6: Multiplicar cada elemento una colección de número decimales, por un número.
 
-Se requiere la implementación de un método en la clase **User**, que permita formatear el nombre de un usuario, intercalando el caracter "_" entre cada letra.
+Se requiere la implementación de un método en la clase **DecimalCollection**, que permita multiplicar cada número de una colección de decimales, por otro número.
 
-Encabezado del método: _**public String includePointsInName() {}**_
+Encabezado del método: _**public void prod(double numberForProducts) {}**_
 
 Algunos casos de ejemplo:
 
-`User: User("Fran", "López")`
-`Resultado: "F_r_a_n"`
+`DecimalCollection: DecimalCollection(3.1, 5.4, 4.7)`
+`numberForProducts: 4.21`
+`Resultado: DecimalCollection(13.051, 22.734, 19.787)`
 
-`User: User("Carmen", "Pérez")`
-`Resultado: "C_a_r_m_e_n"`
+`DecimalCollection: DecimalCollection(4.2, 1.3, 8.9)`
+`numberForProducts: 4.9`
+`Resultado: DecimalCollection(20.58, 6.37, 43.61)`
