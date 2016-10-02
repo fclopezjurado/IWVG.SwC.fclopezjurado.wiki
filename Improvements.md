@@ -23,16 +23,16 @@ Se requiere la implementación de un método en la clase **Point**, que permita 
 
 Encabezado del método: _**public void moveX(int translation) {}**_
 
-Encabezado del método: _**public void moveY(Point translation) {}**_
+Encabezado del método: _**public void moveY(int translation) {}**_
 
 Algunos casos de ejemplo:
 
 `Coordenada1: Point(1, 2)`
 `Translation: 3`
-`Coordenada1 tras ejecución de moveX(): Point(4, 2)`
+`Coordenada1 tras llamada a moveX(): Point(4, 2)`
 
 `Coordenada1: Point(6, 9)`
 `Translation: 7`
-`Coordenada1 tras ejecución de moveY(): Point(6, 16)`
+`Coordenada1 tras llamada a moveY(): Point(6, 16)`
 
 _Se recomienda utilizar un método genérico para el movimiento._
