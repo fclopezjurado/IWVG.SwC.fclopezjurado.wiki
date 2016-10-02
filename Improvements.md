@@ -78,10 +78,10 @@ Encabezado del método: _**public String includePointsInName() {}**_
 Algunos casos de ejemplo:
 
 `User: User("Fran", "López")`
-`Resultado: "F_r_a_n"`
+`Resultado: "F.r.a.n"`
 
 `User: User("Carmen", "Pérez")`
-`Resultado: "C_a_r_m_e_n"`
+`Resultado: "C.a.r.m.e.n"`
 
 ## Improvement 6: Multiplicar cada elemento una colección de número decimales, por un número.
 
