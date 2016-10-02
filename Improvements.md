@@ -22,6 +22,7 @@ Algunos casos de ejemplo:
 Se requiere la implementación de un método en la clase **Point**, que permita incrementar el valor de la coordenada en cierto eje, en un determinado número de unidades.
 
 Encabezado del método: _**public void moveX(int translation) {}**_
+
 Encabezado del método: _**public void moveY(Point translation) {}**_
 
 Algunos casos de ejemplo:
