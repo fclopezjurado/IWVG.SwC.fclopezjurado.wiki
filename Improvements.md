@@ -1,7 +1,7 @@
 #Improvements
 Esta página de la wiki, se destina a la definición de las funcionalidades a implementar.
 
-## Improvement 1: Diferencia entre coordenadas
+## Improvement 1: Diferencia entre coordenadas.
 
 Se requiere la implementación de un método en la clase **Point**, que permita calcular la diferencia existente en cada eje (X,Y) entre dos coordenadas.
 
@@ -17,7 +17,7 @@ Algunos casos de ejemplo:
 `Coordenada2: Point(1, 4)`
 `Resultado: Point(1, 3)`
 
-## Improvement 2: Desplazar la coordenada, _**N**_ unidades en el eje _**X**_ o _**L**_ unidades en el eje _**Y**_
+## Improvement 2: Desplazar la coordenada, _**N**_ unidades en el eje _**X**_ o _**L**_ unidades en el eje _**Y**_.
 
 Se requiere la implementación de un método en la clase **Point**, que permita incrementar el valor de la coordenada en cierto eje, en un determinado número de unidades.
 
@@ -36,3 +36,63 @@ Algunos casos de ejemplo:
 `Coordenada1 tras llamada a moveY(): Point(6, 16)`
 
 _Se recomienda utilizar un método genérico para el movimiento._
+
+## Improvement 3: Suma de un número entero a una fracción.
+
+Se requiere la implementación de un método en la clase **Fraction**, que permita realizar la suma de un número entero a una fracción.
+
+Encabezado del método: _**public void sumInt(int numberToSum) {}**_
+
+Algunos casos de ejemplo:
+
+`Fracción: Fraction(1, 2)`
+`numberToSum: 6`
+`Resultado: Fraction(13, 2)`
+
+`Fracción: Fraction(3, 7)`
+`numberToSum: 4`
+`Resultado: Fraction(31, 7)`
+
+## Improvement 4: Producto entre un número y la inversa de una fracción.
+
+Se requiere la implementación de un método en la clase **Fraction**, que permita realizar el producto entre un número entero y la inversa de una fracción.
+
+Encabezado del método: _**public void inverseAndProduct(int numberForProductOperation) {}**_
+
+Algunos casos de ejemplo:
+
+`Fracción: Fraction(1, 2)`
+`numberForProductOperation: 6`
+`Resultado: Fraction(12, 1)`
+
+`Fracción: Fraction(3, 7)`
+`numberForProductOperation: 4`
+`Resultado: Fraction(28, 3)`
+
+## Improvement 5: Formatear el nombre de un usuario.
+
+Se requiere la implementación de un método en la clase **User**, que permita formatear el nombre de un usuario, intercalando el caracter "_" entre cada letra.
+
+Encabezado del método: _**public String includePointsInName() {}**_
+
+Algunos casos de ejemplo:
+
+`User: User("Fran", "López")`
+`Resultado: "F_r_a_n"`
+
+`User: User("Carmen", "Pérez")`
+`Resultado: "C_a_r_m_e_n"`
+
+## Improvement 6: Formatear el nombre de un usuario.
+
+Se requiere la implementación de un método en la clase **User**, que permita formatear el nombre de un usuario, intercalando el caracter "_" entre cada letra.
+
+Encabezado del método: _**public String includePointsInName() {}**_
+
+Algunos casos de ejemplo:
+
+`User: User("Fran", "López")`
+`Resultado: "F_r_a_n"`
+
+`User: User("Carmen", "Pérez")`
+`Resultado: "C_a_r_m_e_n"`
