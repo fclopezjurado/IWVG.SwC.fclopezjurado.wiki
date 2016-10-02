@@ -13,11 +13,11 @@ FRANCISCO CARLOS LÓPEZ JURADO
 ## Improvements
 
 ### Improvements Fase 1
-* [Mejora 1: Inciales de usuario en clase User](Mejoras#mejora-1-iniciales-del-usuario-clase-user)
-* [Mejora 2: Distancia entre dos puntos de la clase Point](Mejoras#mejora-2-distancia-entre-dos-puntos-de-la-clase-point)
-* [Mejora 3: Eliminar elementos de la colección de la clase DecimalPoint](Mejoras#mejora-3-eliminar-elementos-de-la-colección-de-la-clase-decimacollection)
+* [Improvement 1: Diferencia entre coordenadas.](Improvements#improvement-1-diferencia-entre-coordenadas)
+* [Improvement 2: Desplazar la coordenada, N unidades en el eje X o L unidades en el eje Y.](Improvements#improvement-2-desplazar-la-coordenada-n-unidades-en-el-eje-x-o-l-unidades-en-el-eje-y)
+* [Improvement 3: Suma de un número entero a una fracción.](Improvements#improvement-3-suma-de-un-n%C3%BAmero-entero-a-una-fracci%C3%B3n)
 
 ### Improvements Fase 2
-* [Mejora 4: Añadir el método es isProper a la clase Fraction](Mejoras#mejora-4-añadir-el-método-es-isproper-a-la-clase-fraction)
-* [Mejora 5: Sumar fracciones de la clase Fraction](Mejoras#mejora-5-sumar-fracciones-de-la-clase-fraction)
-* [Mejora 6: Crear función isUnit para la clase Fraction](Mejoras#mejora-6-crear-función-isunit-para-la-clase-fraction)
+* [Improvement 4: Producto entre un número y la inversa de una fracción.](Improvements#improvement-4-producto-entre-un-n%C3%BAmero-y-la-inversa-de-una-fracci%C3%B3n)
+* [Improvement 5: Formatear el nombre de un usuario.](Improvements#improvement-5-formatear-el-nombre-de-un-usuario)
+* [Improvement 6: Multiplicar cada elemento una colección de número decimales, por un número.](Improvements#improvement-6-multiplicar-cada-elemento-una-colecci%C3%B3n-de-n%C3%BAmero-decimales-por-un-n%C3%BAmero)
