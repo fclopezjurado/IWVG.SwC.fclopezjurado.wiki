@@ -23,8 +23,9 @@ FRANCISCO CARLOS LÓPEZ JURADO
 * [Improvement 6: Multiplicar cada elemento una colección de número decimales, por un número.](Improvements#improvement-6-multiplicar-cada-elemento-una-colecci%C3%B3n-de-n%C3%BAmero-decimales-por-un-n%C3%BAmero)
 
 ## Estándares de Trabajo
-* [Para cada mejora, existe una rama en el repositorio. Cada una de estas ramas reciben el nombre de _**Improvement#X**_]
-* [Tras cada mejora, el comentario a utilizar en el commit debe de estar precedido por una # y el número del improvement.]
-* [Antes de hacer el merge de cada rama utilizada para mejoras, con la rama development, es necesario ejecutar las pruebas de cada clase afectada tras el desarrollo.]
-* [Solo el arquitecto tiene la potestad de hacer merge, commit y push sobre la rama master.]
-* [Los desarrollos sobre la rama development, también quedan prohibidos.]
+* Para cada mejora, existe una rama en el repositorio. Cada una de estas ramas reciben el nombre de _**Improvement#X**_
+* Tras cada mejora, el comentario a utilizar en el commit debe de estar precedido por una _**#**_ y el _**número del improvement**_.
+* Antes de hacer el merge de cada rama utilizada para mejoras, con la rama development, es _**necesario ejecutar las pruebas de cada clase afectada tras el desarrollo.**_
+* Cada _**desarrollador**_ es el responsable de hacer su merge con la rama _**development**_, siempre que su desarrollo _**haya pasado todas las pruebas**_.
+* Solo el _**arquitecto**_ tiene la potestad de hacer _**merge, commit y push**_ sobre la rama _**master**_.
+* Los desarrollos sobre la rama development, también quedan prohibidos.
