@@ -1,21 +1,19 @@
 #Improvements
 Esta página de la wiki, se destina a la definición de las funcionalidades a implementar.
 
-## Improvement 1: Diferencia entre coordenadas.
+## Improvement 1: Formatear el nombre de un usuario.
 
-Se requiere la implementación de un método en la clase **Point**, que permita calcular la diferencia existente en cada eje (X,Y) entre dos coordenadas.
+Se requiere la implementación de un método en la clase **User**, que permita formatear el nombre de un usuario, intercalando el caracter "_" entre cada letra.
 
-Encabezado del método: _**public Point diff(Point point) {}**_
+Encabezado del método: _**public String includePointsInName() {}**_
 
 Algunos casos de ejemplo:
 
-`Coordenada1: Point(1, 2)`
-`Coordenada2: Point(3, 5)`
-`Resultado: Point(-2, -3)`
+`User: User("Fran", "López")`
+`Resultado: "F.r.a.n"`
 
-`Coordenada1: Point(2, 7)`
-`Coordenada2: Point(1, 4)`
-`Resultado: Point(1, 3)`
+`User: User("Carmen", "Pérez")`
+`Resultado: "C.a.r.m.e.n"`
 
 ## Improvement 2: Desplazar la coordenada, _**N**_ unidades en el eje _**X**_ o _**L**_ unidades en el eje _**Y**_.
 
@@ -69,19 +67,21 @@ Algunos casos de ejemplo:
 `numberForProductOperation: 4`
 `Resultado: Fraction(28, 3)`
 
-## Improvement 5: Formatear el nombre de un usuario.
+## Improvement 5: División de fracciones.
 
-Se requiere la implementación de un método en la clase **User**, que permita formatear el nombre de un usuario, intercalando el caracter "_" entre cada letra.
+Se requiere la implementación de un método en la clase **Fraction**, que permita realizar la división entre dos fracciones, sin tener en cuenta la simplificación del resultado por denominador.
 
-Encabezado del método: _**public String includePointsInName() {}**_
+Encabezado del método: _**public void div(Fraction fraction) {}**_
 
 Algunos casos de ejemplo:
 
-`User: User("Fran", "López")`
-`Resultado: "F.r.a.n"`
+`Fracción1: Fraction(7, 9)`
+`Fracción2: Fraction(3, 5)`
+`Resultado: Fraction(35, 27)`
 
-`User: User("Carmen", "Pérez")`
-`Resultado: "C.a.r.m.e.n"`
+`Fracción1: Fraction(4, 6)`
+`Fracción2: Fraction(8, 3)`
+`Resultado: Fraction(12, 48)`
 
 ## Improvement 6: Multiplicar cada elemento una colección de número decimales, por un número.
 
